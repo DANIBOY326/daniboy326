@@ -27,7 +27,7 @@ I design responsive digital experiences that connect strong visual communication
 
 ### Selected Web & UI/UX Projects
 
-#### KDMH / Cadenza
+#### ICR Hub
 Innovative Campus Research hub.
 
 [View Live Website](https://icr-website.netlify.app/)
