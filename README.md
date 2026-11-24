@@ -30,7 +30,7 @@ I design responsive digital experiences that connect strong visual communication
 #### ICR Hub
 Innovative Campus Research hub.
 
-[View Live Website](https://icr-website.netlify.app/)
+[View Live Website](https://icresearchers.netlify.app/)
 
 #### KDMH / Cadenza
 Music and event-focused web experience.
