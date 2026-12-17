@@ -1,6 +1,6 @@
 # Daniel Temitope Ojo
 
-### Web & UI/UX Designer | Visual Design | Frontend Development
+### Web developer | UI/UX Designer | Creative Visual Design | Enterprise Solutions.
 
 I’m a multidisciplinary designer with 10+ years of experience across visual design, branding, UI/UX and digital products, backed by a BSc in Computer Science.
 
